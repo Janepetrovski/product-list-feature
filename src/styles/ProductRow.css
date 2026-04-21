@@ -1,0 +1,18 @@
+/* Product Row Component */
+.product-name {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.product-category {
+  color: var(--text-secondary);
+}
+
+.product-price {
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.product-status {
+  text-align: center;
+}
